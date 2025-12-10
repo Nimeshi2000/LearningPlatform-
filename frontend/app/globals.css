@@ -1,0 +1,124 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Light Mode - Bootstrap Gray Color Palette */
+    --background: 210 17% 98%; /* F8F9FA */
+    --foreground: 210 11% 15%; /* 212529 */
+    --card: 0 0% 100%; /* White */
+    --card-foreground: 210 11% 15%; /* 212529 */
+    --popover: 0 0% 100%; /* White */
+    --popover-foreground: 210 11% 15%; /* 212529 */
+    --primary: 210 10% 23%; /* 343A40 */
+    --primary-foreground: 0 0% 100%; /* White */
+    --secondary: 208 7% 46%; /* 6C757D */
+    --secondary-foreground: 0 0% 100%; /* White */
+    --muted: 210 14% 89%; /* DEE2E6 */
+    --muted-foreground: 210 10% 23%; /* 343A40 */
+    --accent: 208 7% 46%; /* 6C757D */
+    --accent-foreground: 0 0% 100%; /* White */
+    --destructive: 0 84% 60%; /* Red */
+    --destructive-foreground: 0 0% 98%; /* White */
+    --border: 210 16% 82%; /* CED4DA */
+    --input: 210 16% 82%; /* CED4DA */
+    --ring: 210 10% 23%; /* 343A40 */
+    --radius: 0.5rem;
+
+    /* Bootstrap Gray Color Variables */
+    --gray-100: 210 17% 98%; /* F8F9FA */
+    --gray-200: 210 16% 93%; /* E9ECEF */
+    --gray-300: 210 14% 89%; /* DEE2E6 */
+    --gray-400: 210 16% 82%; /* CED4DA */
+    --gray-500: 210 11% 71%; /* ADB5BD */
+    --gray-600: 208 7% 46%; /* 6C757D */
+    --gray-700: 206 6% 31%; /* 495057 */
+    --gray-800: 210 10% 23%; /* 343A40 */
+    --gray-900: 210 11% 15%; /* 212529 */
+
+    /* Chart colors */
+    --chart-1: 210 10% 23%; /* 343A40 */
+    --chart-2: 206 6% 31%; /* 495057 */
+    --chart-3: 208 7% 46%; /* 6C757D */
+    --chart-4: 210 11% 71%; /* ADB5BD */
+    --chart-5: 210 16% 82%; /* CED4DA */
+  }
+
+  .dark {
+    /* Dark Mode - Bootstrap Gray Color Palette (Inverted) */
+    --background: 210 11% 15%; /* 212529 */
+    --foreground: 210 17% 98%; /* F8F9FA */
+    --card: 210 10% 23%; /* 343A40 */
+    --card-foreground: 210 17% 98%; /* F8F9FA */
+    --popover: 210 10% 23%; /* 343A40 */
+    --popover-foreground: 210 17% 98%; /* F8F9FA */
+    --primary: 210 14% 89%; /* DEE2E6 */
+    --primary-foreground: 210 11% 15%; /* 212529 */
+    --secondary: 210 11% 71%; /* ADB5BD */
+    --secondary-foreground: 210 11% 15%; /* 212529 */
+    --muted: 206 6% 31%; /* 495057 */
+    --muted-foreground: 210 16% 93%; /* E9ECEF */
+    --accent: 210 11% 71%; /* ADB5BD */
+    --accent-foreground: 210 11% 15%; /* 212529 */
+    --destructive: 0 84% 60%; /* Red */
+    --destructive-foreground: 210 17% 98%; /* F8F9FA */
+    --border: 206 6% 31%; /* 495057 */
+    --input: 206 6% 31%; /* 495057 */
+    --ring: 210 16% 93%; /* E9ECEF */
+
+    /* Bootstrap Gray Color Variables (same as light mode) */
+    --gray-100: 210 17% 98%; /* F8F9FA */
+    --gray-200: 210 16% 93%; /* E9ECEF */
+    --gray-300: 210 14% 89%; /* DEE2E6 */
+    --gray-400: 210 16% 82%; /* CED4DA */
+    --gray-500: 210 11% 71%; /* ADB5BD */
+    --gray-600: 208 7% 46%; /* 6C757D */
+    --gray-700: 206 6% 31%; /* 495057 */
+    --gray-800: 210 10% 23%; /* 343A40 */
+    --gray-900: 210 11% 15%; /* 212529 */
+
+    /* Chart colors */
+    --chart-1: 210 17% 98%; /* F8F9FA */
+    --chart-2: 210 16% 93%; /* E9ECEF */
+    --chart-3: 210 14% 89%; /* DEE2E6 */
+    --chart-4: 210 16% 82%; /* CED4DA */
+    --chart-5: 210 11% 71%; /* ADB5BD */
+  }
+}
+
+/* Keep base styles for body and * */
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+/* Keep utilities */
+
+@layer utilities {
+  .animation-delay-200 {
+    animation-delay: 0.2s;
+  }
+  .animation-delay-300 {
+    animation-delay: 0.3s;
+  }
+  .animation-delay-400 {
+    animation-delay: 0.4s;
+  }
+  .animation-delay-500 {
+    animation-delay: 0.5s;
+  }
+  .animation-delay-1000 {
+    animation-delay: 1s;
+  }
+  .animation-delay-2000 {
+    animation-delay: 2s;
+  }
+  .animation-delay-4000 {
+    animation-delay: 4s;
+  }
+}
